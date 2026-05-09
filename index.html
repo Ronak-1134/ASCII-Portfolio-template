@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ronak Vaghela — Full-Stack Engineer</title>
+  <meta name="description" content="Portfolio of Ronak Vaghela — Freelancer and Full-Stack Developer." />
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+</head>
+<body>
+
+<!-- ─── CUSTOM CURSOR ───────────────────────────────────── -->
+<div id="cursor"></div>
+
+<!-- ─── SCROLL PROGRESS ─────────────────────────────────── -->
+<div id="scroll-progress"></div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  NAV                                                    -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<nav id="nav">
+  <div class="nav-logo">Ronak Vaghela</div>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-available">
+      <div class="available-dot"></div>
+      Available
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  HERO                                                   -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section id="hero">
+
+  <!-- LEFT: ASCII Canvas -->
+  <div id="ascii-panel">
+    <canvas id="ascii-canvas"></canvas>
+    <div class="br-corner"></div>
+    <div id="coord-readout">x: ——  y: ——</div>
+  </div>
+
+  <!-- RIGHT: Info Panel -->
+  <div id="info-panel">
+
+    <div class="info-block">
+      <div class="t-label">Identity</div>
+      <div class="info-name">Ronak<br>Vaghela</div>
+      <div class="info-role">Full-Stack Engineer &amp; Freelancer</div>
+    </div>
+
+    <div class="info-block">
+      <div class="t-label">Education</div>
+      <div class="edu-table">
+        <div class="edu-row">
+          <span class="edu-level">10th</span>
+          <span class="edu-name">Navyug Vidhyalaya</span>
+          <span class="edu-meta">2020 · 88.50%</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-level">12th</span>
+          <span class="edu-name">H.S Shah HighSchool</span>
+          <span class="edu-meta">2022 · 79.07%</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-level">B.Tech</span>
+          <span class="edu-name">LDCE, CE</span>
+          <span class="edu-meta">2026 · 8.7 CG</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-block">
+      <div class="t-label">Stack</div>
+      <div class="tag-row">
+        <span class="tag">HTML</span>
+        <span class="tag">Css</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Node</span>
+        <span class="tag">Python</span>
+        <span class="tag">Express</span>
+        <span class="tag">C</span>
+        <span class="tag">JAVA</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">Postgres</span>
+        <span class="tag">Docker</span>
+        <span class="tag">FireBase</span>
+      </div>
+    </div>
+
+    <div class="info-block">
+      <a href="assets/resume.pdf" download class="resume-btn">↓ Resume.pdf</a>
+    </div>
+
+    <div class="info-block">
+      <div class="t-label">About</div>
+      <div class="info-about">
+        Building Projects that scale and best in <br>
+        the market. Open to Freelance Work. Good in <br>
+        Full Stack development, webiste and applications.
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </div><!-- /info-panel -->
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  01 — EXPERIENCE                                        -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section id="experience" class="section">
+  <div class="section-header reveal">
+    <span class="t-section-num">01 ——</span>
+    <h2 class="section-title">Experience</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- Entry 1 -->
+  <div class="exp-entry">
+    <div class="exp-header">
+      <div>
+        <div class="exp-company">Unified Mentor</div>
+        <div class="exp-role">Software Engineering Intern</div>
+        <div class="exp-meta">Ahemdabad &nbsp;·&nbsp; Remote</div>
+      </div>
+      <div class="exp-duration">Jan – Mar 2026</div>
+    </div>
+    <div class="exp-desc">
+      Designed and shipped a distributed rate-limiter for Workers KV using a token-bucket algorithm
+      over a gossip protocol, reducing tail latency by 34% at p99. Built internal tooling for
+      real-time traffic inspection using Rust and WebAssembly, deployed across 300+ PoPs globally.
+      Contributed to the Pingora HTTP proxy framework, fixing a connection-pool starvation bug
+      under bursty load.
+    </div>
+    <div class="tag-row" style="margin-top:16px;">
+      <span class="tag">FullStack</span>
+      <span class="tag">React</span>
+      <span class="tag">Node</span>
+      <span class="tag">Firebase</span>
+      <span class="tag">Docker</span>
+    </div>
+  </div>
+
+  <hr class="exp-separator" />
+
+  <!-- Entry 2 -->
+  <div class="exp-entry">
+    <div class="exp-header">
+      <div>
+        <div class="exp-company">TatvaSoft</div>
+        <div class="exp-role">.Net Developer</div>
+        <div class="exp-meta">Ahmedabad, In &nbsp;·&nbsp; Remote</div>
+      </div>
+      <div class="exp-duration">july 2025 – july 2025</div>
+    </div>
+    <div class="exp-desc">
+      Gained hands-on experience in full-stack development using Angular, .NET Core (C#), PostgreSQL, and Entity 
+      Framework. Built and deployed a mini-project with Role-Based Authentication, CRUD operations, and LINQ queries 
+      following the Code First Approach.Learned and applied AWS deployment strategies and explored tools like Swagger
+      for API testing and documentation.
+    </div>
+    <div class="tag-row" style="margin-top:16px;">
+      <span class="tag">DotNet</span>
+      <span class="tag">Angular</span>
+      <span class="tag">Postgre</span>
+      <span class="tag">.NET core</span>
+      <span class="tag">LINQ</span>
+      <span class="tag">Entity framework</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  02 — PROJECTS                                          -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section id="projects" class="section">
+  <div class="section-header reveal">
+    <span class="t-section-num">02 ——</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- Row 1: Featured -->
+    <div class="projects-row-1">
+      <div class="card card-featured">
+        <div class="card-index" style="position:absolute;top:20px;right:24px;">01</div>
+        <div class="card-featured-inner">
+          <!-- Left -->
+          <div>
+            <div class="card-tag-row">
+              <span class="tag">Documets</span>
+              <span class="tag">Distributed</span>
+              <span class="tag">Featured</span>
+            </div>
+            <div class="card-title">Govt-Doc-Vault</div>
+            <div class="card-desc">
+               Developed a full-stack document storage platform using Vanilla JavaScript and Firebase with OTP-based 
+               authentication and secure file upload.Implemented role-based access control, family sharing, Firestore/Storage 
+               security rules, and audit logging to ensure data privacy and integrity.
+            </div>
+            <div class="card-footer">
+              <div class="card-lang">// React &nbsp; // Js &nbsp; // Firebase</div>
+              <div class="card-arrow">↗</div>
+            </div>
+          </div>
+          <!-- Right: ASCII diagram -->
+          <div>
+            <pre class="card-ascii-art">
+┌─────────────────────────┐
+│   RAFT CLUSTER [n=5]    │
+│                         │
+│  ┌───┐  ┌───┐  ┌───┐   │
+│  │ F │  │ L │  │ F │   │
+│  └─┬─┘  └─┬─┘  └─┬─┘   │
+│    └──────┼──────┘      │
+│  ┌───┐   │    ┌───┐    │
+│  │ F │───┘    │ F │    │
+│  └───┘        └───┘    │
+│                         │
+│  L = Leader             │
+│  F = Follower           │
+│  heartbeat: 150ms       │
+│  election:  300ms       │
+└─────────────────────────┘</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Regular cards -->
+    <div class="projects-row-2">
+
+      <div class="card card-regular">
+        <div class="card-index">02</div>
+        <div class="card-tag-row">
+          <span class="tag">Game tracking</span>
+          <span class="tag">Design</span>
+        </div>
+        <div class="card-title">QuestLog</div>
+        <div class="card-desc">
+          A library for mechanistic interpretability of transformer LLMs. Supports activation
+          patching, attention head decomposition, and logit lens probing. Used to replicate
+          3 findings from the Circuits thread on GPT-2 Small.
+        </div>
+        <div class="card-footer">
+          <div class="card-lang">// React &nbsp; // API</div>
+          <div class="card-arrow">↗</div>
+        </div>
+      </div>
+
+      <div class="card card-regular">
+        <div class="card-index">03</div>
+        <div class="card-tag-row">
+          <span class="tag">Github</span>
+          <span class="tag">AI</span>
+        </div>
+        <div class="card-title">AI codebase reviewer</div>
+        <div class="card-desc">
+          A from-scratch compiler for a statically-typed language with first-class functions,
+          algebraic data types, and pattern matching. Targets LLVM IR. Implements
+          Hindley-Milner type inference and closure conversion.
+        </div>
+        <div class="card-footer">
+          <div class="card-lang">// React &nbsp; // Node</div>
+          <div class="card-arrow">↗</div>
+        </div>
+      </div>
+
+      <div class="card card-regular">
+        <div class="card-index">04</div>
+        <div class="card-tag-row">
+          <span class="tag">Web</span>
+          <span class="tag">animation</span>
+        </div>
+        <div class="card-title">Zentry gaming website</div>
+        <div class="card-desc">
+          A Notion-like collaborative text editor using CRDTs (Yjs) for conflict-free
+          merging, WebSocket presence, and operational transform fallback. Supports
+          concurrent edits across 50+ clients with &lt;20ms propagation latency.
+        </div>
+        <div class="card-footer">
+          <div class="card-lang">// JavaScript and React &nbsp; // GSAP</div>
+          <div class="card-arrow">↗</div>
+        </div>
+      </div>
+
+    </div><!-- /row-2 -->
+  </div><!-- /projects-grid -->
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  03 — CONTACT                                           -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="contact-inner">
+
+    <div class="reveal-contact">
+      <div class="contact-heading">Let's build<br>something.</div>
+      <div class="contact-sub">Open to full-time roles and interesting problems.</div>
+    </div>
+
+    <hr class="contact-rule reveal-contact" />
+
+    <div class="reveal-contact">
+      <a href="mailto:vaghelaronak1134@gmail.com" class="contact-link">
+        <span class="arrow">→</span>vaghelaronak1134@gmail.com
+      </a>
+      <a href="https://github.com/Ronak-1134" target="_blank" rel="noopener" class="contact-link">
+        <span class="arrow">→</span>github.com/Ronak
+      </a>
+      <a href="https://www.linkedin.com/in/ronak-vaghela11/" target="_blank" rel="noopener" class="contact-link">
+        <span class="arrow">→</span>linkedin.com/in/Ronak
+      </a>
+    </div>
+
+    <div class="reveal-contact">
+      <a href="assets/resume.pdf" download class="resume-btn-lg">↓ Resume.pdf</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  FOOTER                                                 -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<footer id="footer">
+  <span class="footer-text">© 2026 Ronak Vaghela</span>
+  <span class="footer-text">Designed &amp; engineered by Ronak Vaghela</span>
+</footer>
+
+<!-- ─── SCRIPTS ──────────────────────────────────────────── -->
+<script src="scripts/ascii.js"></script>
+<script src="scripts/main.js"></script>
+<script src="scripts/cursor.js"></script>
+
+</body>
+</html>

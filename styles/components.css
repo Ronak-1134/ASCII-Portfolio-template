@@ -1,0 +1,71 @@
+/* ─── CUSTOM CURSOR ────────────────────────────────────── */
+#cursor {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 50%;
+  background: var(--white);
+  width: 5px;
+  height: 5px;
+  transition: width 0.18s ease, height 0.18s ease,
+              border-radius 0.18s ease, background 0.18s ease,
+              border 0.18s ease;
+  will-change: transform;
+  mix-blend-mode: difference;
+}
+
+#cursor.on-ascii {
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.30);
+}
+
+#cursor.on-card {
+  width: 52px;
+  height: 52px;
+  border-radius: 2px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.35);
+}
+
+#cursor.on-link {
+  width: 18px;
+  height: 18px;
+  background: var(--white);
+  border-radius: 50%;
+}
+
+/* ─── RESUME BUTTON (contact section) ─────────────────── */
+.resume-btn-lg {
+  display: inline-block;
+  margin-top: 48px;
+  padding: 11px 28px;
+  border: 1px solid var(--w20);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--w55);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.resume-btn-lg:hover {
+  background: var(--w05);
+  border-color: var(--w45);
+  color: var(--white);
+  transform: translateY(-1px);
+}
+
+/* ─── SECTION REVEAL ───────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
